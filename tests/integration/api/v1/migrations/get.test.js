@@ -1,9 +1,9 @@
 import database from "infra/database.js";
-import orchestrator from "tests/orchestrator";
+import orchestrator from "tests/orchestrator.js";
 
 beforeAll(async () => {
-  await orchestrator.waitForServices();
-  database.cleanDatabase;
+  await orchestrator.waitForAllServices();
+  await database.cleanDatabase();
 });
 
 test("Get to api/v1/migrations should return 200", async () => {

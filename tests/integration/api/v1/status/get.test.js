@@ -1,7 +1,7 @@
-import orchestrator from "tests/orchestrator";
+import orchestrator from "tests/orchestrator.js";
 
 beforeAll(async () => {
-  await orchestrator.waitForServices();
+  await orchestrator.waitForAllServices();
 });
 
 test("Get to api/v1/status should return 200", async () => {

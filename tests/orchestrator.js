@@ -1,6 +1,6 @@
 import retry from "async-retry";
 
-async function waitForServices() {
+async function waitForAllServices() {
   await waitForWebServer();
 
   async function waitForWebServer() {
@@ -16,5 +16,5 @@ async function waitForServices() {
 }
 
 export default {
-  waitForServices,
+  waitForAllServices,
 };
